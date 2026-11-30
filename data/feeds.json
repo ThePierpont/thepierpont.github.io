@@ -1,9 +1,21 @@
 {
-  "updated": "2026-11-30T09:43:27+00:00",
+  "updated": "2026-11-30T21:03:54+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
     "diary": [
+      {
+        "title": "The Further Mis-Adventures of Cliff Booth",
+        "year": "2026",
+        "rating": 3.5,
+        "liked": true,
+        "rewatch": false,
+        "watched": "2026-11-30",
+        "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/3/4/3/3/9/1334339-the-further-mis-adventures-of-cliff-booth-0-600-0-900-crop.jpg?v=60142816e0",
+        "review": "They just wanted to make the coolest guy of the 70s\nDoes it even need the story?",
+        "link": "https://letterboxd.com/thepierpont/film/the-further-mis-adventures-of-cliff-booth/",
+        "published": "2026-11-30T20:01:51+00:00"
+      },
       {
         "title": "How to Rob a Bank",
         "year": "2026",
@@ -591,18 +603,6 @@
         "review": "Movie that suffers from characters stupidly \nAlso, when it comes to horror movies based in religion god and demons are real , are gay people actually destined for hell , like how strict is God. Questions left over from conjuring",
         "link": "https://letterboxd.com/thepierpont/film/leviticus-2026/",
         "published": "2026-06-22T20:46:56+00:00"
-      },
-      {
-        "title": "I Saw the TV Glow",
-        "year": "2024",
-        "rating": 4.5,
-        "liked": true,
-        "rewatch": false,
-        "watched": "2026-06-21",
-        "poster": "https://a.ltrbxd.com/resized/film-poster/7/7/2/2/3/0/772230-i-saw-the-tv-glow-0-600-0-900-crop.jpg?v=73972177ff",
-        "review": "Tense, dreamy, confusing \nBest way to ever bring back a show",
-        "link": "https://letterboxd.com/thepierpont/film/i-saw-the-tv-glow/",
-        "published": "2026-06-22T04:12:21+00:00"
       }
     ],
     "lists": [
