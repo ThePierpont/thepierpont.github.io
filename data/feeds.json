@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:20:01+00:00",
+  "updated": "2026-12-01T00:05:26+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
@@ -612,7 +612,7 @@
         "published": "2026-01-09T02:25:06+00:00",
         "description": "",
         "ranked": true,
-        "count": 53,
+        "count": 54,
         "films": [
           {
             "title": "The Invite",
@@ -792,7 +792,7 @@
         "slug": "2026-ranked",
         "title": "2026 Ranked",
         "link": "https://letterboxd.com/ThePierpont/list/2026-ranked/",
-        "count": 53,
+        "count": 54,
         "top": [
           {
             "title": "The Invite",
