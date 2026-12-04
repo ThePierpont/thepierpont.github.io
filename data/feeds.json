@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:00:08+00:00",
+  "updated": "2026-12-04T23:17:59+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
@@ -975,44 +975,44 @@
     "source": "Citadel Wire",
     "items": [
       {
-        "title": "EDITOR WIRE: Nvidia slides 8.6% as Semafor reports expected 10-Q filing delay ahead of 5:30 p.m. ET SEC deadline",
-        "link": "https://citadelwire.com/posts/2026-12-04-152546",
-        "published": "2026-12-04T15:25:46+00:00"
+        "title": "CODE WIRE: sglang v1.0.0",
+        "link": "https://citadelwire.com/posts/2026-12-04-223907",
+        "published": "2026-12-04T22:39:07+00:00"
       },
       {
-        "title": "EDITOR WIRE: Bluetooth Core 7.0 and IoT hardware spark new wave of elliptic-curve panic despite zero public break",
-        "link": "https://citadelwire.com/posts/2026-12-04-151259",
-        "published": "2026-12-04T15:12:59+00:00"
+        "title": "MAIN WIRE (22:00 UTC): Trump Defends Nvidia CEO Huang After Congressional Grilling (+4)",
+        "link": "https://citadelwire.com/posts/2026-12-04-220009",
+        "published": "2026-12-04T22:00:09+00:00"
       },
       {
-        "title": "MAIN WIRE (15:00 UTC): Sweden Forms Four-Party Minority Government Under Prime Minister Ulf Kristersson (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-04-150008",
-        "published": "2026-12-04T15:00:08+00:00"
+        "title": "WEEKLY WIRE · 2026-12-04 — Reinstated Nvidia CEO Jensen Huang faced bipartisan questioning in Congress over an…",
+        "link": "https://citadelwire.com/posts/2026-12-04-214509",
+        "published": "2026-12-04T21:45:09+00:00"
       },
       {
-        "title": "MAIN WIRE (14:00 UTC): U.S. Payrolls Unexpectedly Fall by 6,000 in November (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-04-140009",
-        "published": "2026-12-04T14:00:09+00:00"
+        "title": "DAILY WIRE · 2026-12-04 — Bitcoin Breaks Below $50,000 as Developers Prioritize Post-Quantum Signatures",
+        "link": "https://citadelwire.com/posts/2026-12-04-213008",
+        "published": "2026-12-04T21:30:08+00:00"
       },
       {
-        "title": "MAIN WIRE (13:00 UTC): Bitcoin Holders Realize Record $4 Billion in Losses as Selloff Tests Corporate Loans (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-04-130008",
-        "published": "2026-12-04T13:00:08+00:00"
+        "title": "EDITOR WIRE: Unverified Shkreli rumor of OpenAI P=BQP proof hammers quantum stocks and drags Bitcoin below $48,000",
+        "link": "https://citadelwire.com/posts/2026-12-04-211120",
+        "published": "2026-12-04T21:11:20+00:00"
       },
       {
-        "title": "MORNING WIRE · 2026-12-04 — Markets enter Friday focused on November US nonfarm payrolls as the final major…",
-        "link": "https://citadelwire.com/posts/2026-12-04-123356",
-        "published": "2026-12-04T12:33:56+00:00"
+        "title": "MAIN WIRE (21:00 UTC): TSMC Adds $100 Billion to Arizona Chipmaking Buildout (+3)",
+        "link": "https://citadelwire.com/posts/2026-12-04-210009",
+        "published": "2026-12-04T21:00:09+00:00"
       },
       {
-        "title": "MAIN WIRE (12:00 UTC): Fire Kills Five at Russia's Secretive Sarov Nuclear Weapons Center (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-04-120008",
-        "published": "2026-12-04T12:00:08+00:00"
+        "title": "MAIN WIRE (20:00 UTC): U.S. Supreme Court Clears First Federal Military Execution in 65 Years (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-04-200008",
+        "published": "2026-12-04T20:00:08+00:00"
       },
       {
-        "title": "MAIN WIRE (11:00 UTC): Google Chrome to Distrust ECDSA P-256 Certificate Keys From March 2027 (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-04-110008",
-        "published": "2026-12-04T11:00:08+00:00"
+        "title": "MAIN WIRE (19:00 UTC): Federal Judge Sentences Ex-Trump Adviser John Bolton to Six Months in Prison (+4)",
+        "link": "https://citadelwire.com/posts/2026-12-04-190008",
+        "published": "2026-12-04T19:00:08+00:00"
       }
     ]
   }
