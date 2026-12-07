@@ -1,9 +1,21 @@
 {
-  "updated": "2026-12-06T23:25:33+00:00",
+  "updated": "2026-12-07T08:24:06+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
     "diary": [
+      {
+        "title": "War for the Planet of the Apes",
+        "year": "2017",
+        "rating": 4.0,
+        "liked": true,
+        "rewatch": false,
+        "watched": "2026-12-06",
+        "poster": "https://a.ltrbxd.com/resized/sm/upload/8x/qv/nm/63/ijQHiImv16vNSeZQsmih04kwn0C-0-600-0-900-crop.jpg?v=fa3e7ba9ed",
+        "review": "You’re not able to be selfish , you gotta raise the pack.",
+        "link": "https://letterboxd.com/thepierpont/film/war-for-the-planet-of-the-apes/",
+        "published": "2026-12-07T02:43:44+00:00"
+      },
       {
         "title": "The Further Mis-Adventures of Cliff Booth",
         "year": "2026",
@@ -591,18 +603,6 @@
         "review": "It really just keeps getting worse, almost like , a consistent decent",
         "link": "https://letterboxd.com/thepierpont/film/the-descent/",
         "published": "2026-06-23T04:43:28+00:00"
-      },
-      {
-        "title": "Leviticus",
-        "year": "2026",
-        "rating": 3.5,
-        "liked": true,
-        "rewatch": false,
-        "watched": "2026-06-22",
-        "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/3/7/6/2/2/1437622-leviticus-2026-0-600-0-900-crop.jpg?v=87cb79b6d2",
-        "review": "Movie that suffers from characters stupidly \nAlso, when it comes to horror movies based in religion god and demons are real , are gay people actually destined for hell , like how strict is God. Questions left over from conjuring",
-        "link": "https://letterboxd.com/thepierpont/film/leviticus-2026/",
-        "published": "2026-06-22T20:46:56+00:00"
       }
     ],
     "lists": [
@@ -975,44 +975,44 @@
     "source": "Citadel Wire",
     "items": [
       {
-        "title": "MAIN WIRE (23:00 UTC): Trump Demands 'Giant' Rate Cut Days Before Expected Fed Hike (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-06-230005",
-        "published": "2026-12-06T23:00:05+00:00"
+        "title": "MAIN WIRE (08:00 UTC): LG Energy Solution Restarts Seven of 15 Plants as LG CNS Flags Cloud Breach (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-07-080006",
+        "published": "2026-12-07T08:00:06+00:00"
       },
       {
-        "title": "MAIN WIRE (22:00 UTC): U.S. Military Confirms Friendly Fire Downed F-16 Over Strait of Hormuz (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-06-220005",
-        "published": "2026-12-06T22:00:05+00:00"
+        "title": "MAIN WIRE (07:00 UTC): Bain-Backed WHI Holdings Cancels $752 Million Japanese IPO After Cyberattack (+3)",
+        "link": "https://citadelwire.com/posts/2026-12-07-070005",
+        "published": "2026-12-07T07:00:05+00:00"
       },
       {
-        "title": "DAILY WIRE · 2026-12-06 — Eisenkot Announces Israeli Coalition Deal to Unseat Netanyahu",
-        "link": "https://citadelwire.com/posts/2026-12-06-213005",
-        "published": "2026-12-06T21:30:05+00:00"
+        "title": "MAIN WIRE (06:00 UTC): Russia's A7 Payments Group Holds Talks With Ghanaian Officials on Gold-for-Oil Deal (+4)",
+        "link": "https://citadelwire.com/posts/2026-12-07-060005",
+        "published": "2026-12-07T06:00:05+00:00"
       },
       {
-        "title": "MAIN WIRE (21:00 UTC): EU Clears Ukraine Peace Framework With Conditional Sanctions Relief and Snapback Plan (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-06-210005",
-        "published": "2026-12-06T21:00:05+00:00"
+        "title": "EDITOR WIRE: Taiwan's Taiex closes down 5.07% as Nvidia's export-compliance review hits the AI server supply chain",
+        "link": "https://citadelwire.com/posts/2026-12-07-053911",
+        "published": "2026-12-07T05:39:11+00:00"
       },
       {
-        "title": "EDITOR WIRE: Reuters: NSA weighs security clearances and mandatory \"first look\" on AI cryptography research —…",
-        "link": "https://citadelwire.com/posts/2026-12-06-203406",
-        "published": "2026-12-06T20:34:06+00:00"
+        "title": "MAIN WIRE (05:00 UTC): DOJ Probes Former Megaspeed Executive Alice Huang Over Foreign-Agent Violations (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-07-050005",
+        "published": "2026-12-07T05:00:05+00:00"
       },
       {
-        "title": "MAIN WIRE (20:00 UTC): Israel's Eisenkot Forms Coalition Ahead of Vote to Unseat Netanyahu (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-06-200005",
-        "published": "2026-12-06T20:00:05+00:00"
+        "title": "EDITOR WIRE: Elon Musk dismisses Bitcoin cryptography panic",
+        "link": "https://citadelwire.com/posts/2026-12-07-040424",
+        "published": "2026-12-07T04:04:24+00:00"
       },
       {
-        "title": "MAIN WIRE (19:00 UTC): Gambia's Adama Barrow Wins Third Presidential Term (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-06-190005",
-        "published": "2026-12-06T19:00:05+00:00"
+        "title": "MAIN WIRE (04:00 UTC): U.S. Disables Commercial Tanker Breaching Iran Blockade as Peace Talks Stall (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-07-040005",
+        "published": "2026-12-07T04:00:05+00:00"
       },
       {
-        "title": "MAIN WIRE (18:00 UTC): Zelensky Visits UK Airbase as RAF Trains New Ukrainian Military Pilots (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-06-180005",
-        "published": "2026-12-06T18:00:05+00:00"
+        "title": "MAIN WIRE (03:00 UTC): Pro-Reunification Opposition Wins Most Seats in Northern Cyprus Election (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-07-030005",
+        "published": "2026-12-07T03:00:05+00:00"
       }
     ]
   }
