@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:35:31+00:00",
+  "updated": "2026-12-09T05:52:21+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
@@ -975,44 +975,44 @@
     "source": "Citadel Wire",
     "items": [
       {
-        "title": "MAIN WIRE (20:00 UTC): Anthropic Bars Claude From Breaking Cryptography, Including Post-Quantum Schemes (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-08-200007",
-        "published": "2026-12-08T20:00:07+00:00"
+        "title": "CODE WIRE: OpenCode v2.5.0",
+        "link": "https://citadelwire.com/posts/2026-12-09-052907",
+        "published": "2026-12-09T05:29:07+00:00"
       },
       {
-        "title": "MAIN WIRE (19:00 UTC): Israel's Eisenkot Drafts Coalition Deal With Ultra-Orthodox Party to Unseat Netanyahu (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-08-190007",
-        "published": "2026-12-08T19:00:07+00:00"
+        "title": "MAIN WIRE (05:00 UTC): South Korean Lawmakers File Impeachment Motion Against Supreme Court Chief (+3)",
+        "link": "https://citadelwire.com/posts/2026-12-09-050007",
+        "published": "2026-12-09T05:00:07+00:00"
       },
       {
-        "title": "EDITOR WIRE: NSA confirms collaboration with U.S. AI labs against foreign espionage, denies slowing AI development",
-        "link": "https://citadelwire.com/posts/2026-12-08-182531",
-        "published": "2026-12-08T18:25:31+00:00"
+        "title": "EDITOR WIRE: Ten Bitcoin developers revise post-quantum upgrade blueprint to add secp256k1 hybrid signature paths",
+        "link": "https://citadelwire.com/posts/2026-12-09-041838",
+        "published": "2026-12-09T04:18:38+00:00"
       },
       {
-        "title": "EDITOR WIRE: Zcash holders vote over 99.8% for post-quantum signatures and shielded-pool safeguards, though core lab…",
-        "link": "https://citadelwire.com/posts/2026-12-08-182101",
-        "published": "2026-12-08T18:21:01+00:00"
+        "title": "EDITOR WIRE: Trump directly emailed Fed governors demanding rate cuts ahead of Wednesday's expected hike",
+        "link": "https://citadelwire.com/posts/2026-12-09-040638",
+        "published": "2026-12-09T04:06:38+00:00"
       },
       {
-        "title": "MAIN WIRE (18:00 UTC): U.S. Sanctions Russian-Tied Network Over Strait of Hormuz Oil Smuggling (+4)",
-        "link": "https://citadelwire.com/posts/2026-12-08-180007",
-        "published": "2026-12-08T18:00:07+00:00"
+        "title": "MAIN WIRE (04:00 UTC): CFTC Chair Signals New Crypto Rules and Protections for Blockchain Developers (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-09-040008",
+        "published": "2026-12-09T04:00:08+00:00"
       },
       {
-        "title": "EDITOR WIRE: DOJ unseals superseding indictment linking $2.5B Nvidia GPU smuggling scheme directly to Megaspeed and…",
-        "link": "https://citadelwire.com/posts/2026-12-08-173804",
-        "published": "2026-12-08T17:38:04+00:00"
+        "title": "MAIN WIRE (03:00 UTC): Houthi Strike on Riyadh's Kingdom Tower Injures 13 (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-09-030007",
+        "published": "2026-12-09T03:00:07+00:00"
       },
       {
-        "title": "MAIN WIRE (17:00 UTC): Russian Strike Cuts Power Across Dnipro Region as Vinnytsia Attack Kills Three (+4)",
-        "link": "https://citadelwire.com/posts/2026-12-08-170006",
-        "published": "2026-12-08T17:00:06+00:00"
+        "title": "If you find Citadel Wire useful, consider donating to help cover our infrastructure costs. We run on…",
+        "link": "https://citadelwire.com/posts/2026-12-09-024505",
+        "published": "2026-12-09T02:45:05+00:00"
       },
       {
-        "title": "CODE WIRE: Tails OS 7.19",
-        "link": "https://citadelwire.com/posts/2026-12-08-165907",
-        "published": "2026-12-08T16:59:07+00:00"
+        "title": "EDITOR WIRE: New upgrades live on citadelwire.com and the Citadel Wire desk: 13-exchange live session bar, AI agent…",
+        "link": "https://citadelwire.com/posts/2026-12-09-023649",
+        "published": "2026-12-09T02:36:49+00:00"
       }
     ]
   }
