@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:54:14+00:00",
+  "updated": "2026-12-14T07:59:11+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
@@ -975,44 +975,44 @@
     "source": "Citadel Wire",
     "items": [
       {
-        "title": "EDITOR WIRE: Why offering opt-in NIST P-521 extends Bitcoin's elliptic-curve runway even if secp256k1 weakens",
-        "link": "https://citadelwire.com/posts/2026-12-13-174434",
-        "published": "2026-12-13T17:44:34+00:00"
+        "title": "MAIN WIRE (07:00 UTC): Iran's Guards Claim Attack on Kuwaiti Airbase Hosting U.S. Drone Center (+3)",
+        "link": "https://citadelwire.com/posts/2026-12-14-070043",
+        "published": "2026-12-14T07:00:43+00:00"
       },
       {
-        "title": "MAIN WIRE (17:00 UTC): Saudi Defense Minister to Meet Trump in Miami to Urge Iran De-escalation",
-        "link": "https://citadelwire.com/posts/2026-12-13-170041",
-        "published": "2026-12-13T17:00:41+00:00"
+        "title": "EDITOR WIRE: Tibane Labs traces Ledger nonce bias to a 64-byte big-number padding bug across Bitcoin Taproot and…",
+        "link": "https://citadelwire.com/posts/2026-12-14-065634",
+        "published": "2026-12-14T06:56:34+00:00"
       },
       {
-        "title": "EDITOR WIRE: Hash-based Bitcoin signature tradeoffs — throughput, multisig, and wallet UX — and how developers are…",
-        "link": "https://citadelwire.com/posts/2026-12-13-160836",
-        "published": "2026-12-13T16:08:36+00:00"
+        "title": "CODE WIRE: Ashigaru Desktop v2.0.0",
+        "link": "https://citadelwire.com/posts/2026-12-14-062943",
+        "published": "2026-12-14T06:29:43+00:00"
       },
       {
-        "title": "MAIN WIRE (16:00 UTC): U.S.-China AI Talks Stall Ahead of Trump-Xi Meeting in Miami (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-13-160040",
-        "published": "2026-12-13T16:00:40+00:00"
+        "title": "MAIN WIRE (06:00 UTC): UK-Made Munition Linked to Saudi Airstrike That Killed at Least 57 in Yemen (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-14-060058",
+        "published": "2026-12-14T06:00:58+00:00"
       },
       {
-        "title": "MAIN WIRE (15:00 UTC): Houthi Drone Downed Near Riyadh as Fighting in Yemen's Taiz Intensifies (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-13-150041",
-        "published": "2026-12-13T15:00:41+00:00"
+        "title": "MAIN WIRE (05:00 UTC): Xi Warns EU Against 'De-Sinicising' Trade on G20 Sidelines (+3)",
+        "link": "https://citadelwire.com/posts/2026-12-14-050042",
+        "published": "2026-12-14T05:00:42+00:00"
       },
       {
-        "title": "CODE WIRE: Start9 SDK start-sdk/v5.0.1",
-        "link": "https://citadelwire.com/posts/2026-12-13-142941",
-        "published": "2026-12-13T14:29:41+00:00"
+        "title": "CODE WIRE: openclaw v2026.11.33",
+        "link": "https://citadelwire.com/posts/2026-12-14-041941",
+        "published": "2026-12-14T04:19:41+00:00"
       },
       {
-        "title": "MAIN WIRE (14:00 UTC): Iran Claims Three Oil Tankers Hit Mines and Caught Fire in Strait of Hormuz (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-13-140041",
-        "published": "2026-12-13T14:00:41+00:00"
+        "title": "MAIN WIRE (04:00 UTC): Trump Floats U.S. 'Offensive' Against Iran as War Enters Defense Bill Fight (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-14-040041",
+        "published": "2026-12-14T04:00:41+00:00"
       },
       {
-        "title": "MAIN WIRE (13:00 UTC): Exxon Plans $45 Billion LNG Push in Mozambique and Papua New Guinea (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-13-130041",
-        "published": "2026-12-13T13:00:41+00:00"
+        "title": "MAIN WIRE (03:00 UTC): Magnitude 5.8 Earthquake Kills at Least 39 in Northwestern China's Gansu Province (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-14-030041",
+        "published": "2026-12-14T03:00:41+00:00"
       }
     ]
   }
