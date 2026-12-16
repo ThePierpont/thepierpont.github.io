@@ -1,9 +1,21 @@
 {
-  "updated": "2026-12-16T01:23:00+00:00",
+  "updated": "2026-12-16T13:31:23+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
     "diary": [
+      {
+        "title": "Dune: Part Three",
+        "year": "2026",
+        "rating": 4.5,
+        "liked": true,
+        "rewatch": false,
+        "watched": "2026-12-15",
+        "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+        "review": "First is building, second is a confident triumph of the top, third is destroying it all. We can’t take it when we die, we must leave it for our kin",
+        "link": "https://letterboxd.com/thepierpont/film/dune-part-three/",
+        "published": "2026-12-16T05:48:37+00:00"
+      },
       {
         "title": "War for the Planet of the Apes",
         "year": "2017",
@@ -591,18 +603,6 @@
         "review": "I feel like I’ve seen this story so many times, but just putting it with toys and what seems like plot lines planned around jokes, just incredible. Best Steve Jobs investment",
         "link": "https://letterboxd.com/thepierpont/film/toy-story/",
         "published": "2026-07-05T07:34:10+00:00"
-      },
-      {
-        "title": "The Descent",
-        "year": "2005",
-        "rating": 3.0,
-        "liked": true,
-        "rewatch": false,
-        "watched": "2026-06-22",
-        "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/2/0/4/47204-the-descent-0-600-0-900-crop.jpg?v=bdd6f75932",
-        "review": "It really just keeps getting worse, almost like , a consistent decent",
-        "link": "https://letterboxd.com/thepierpont/film/the-descent/",
-        "published": "2026-06-23T04:43:28+00:00"
       }
     ],
     "lists": [
@@ -612,7 +612,7 @@
         "published": "2026-01-09T02:25:06+00:00",
         "description": "",
         "ranked": true,
-        "count": 54,
+        "count": 55,
         "films": [
           {
             "title": "The Invite",
@@ -792,7 +792,7 @@
         "slug": "2026-ranked",
         "title": "2026 Ranked",
         "link": "https://letterboxd.com/ThePierpont/list/2026-ranked/",
-        "count": 54,
+        "count": 55,
         "top": [
           {
             "title": "The Invite",
@@ -975,44 +975,44 @@
     "source": "Citadel Wire",
     "items": [
       {
-        "title": "MAIN WIRE (01:00 UTC): OpenAI Unveils AI Technique to Adapt Software Exploits in Real Time (+4)",
-        "link": "https://citadelwire.com/posts/2026-12-16-010013",
-        "published": "2026-12-16T01:00:13+00:00"
+        "title": "MAIN WIRE (13:00 UTC): DR Congo's Mine-Ownership Decree Puts $550 Million in Chinese Loans at Risk (+3)",
+        "link": "https://citadelwire.com/posts/2026-12-16-130013",
+        "published": "2026-12-16T13:00:13+00:00"
       },
       {
-        "title": "MAIN WIRE (00:00 UTC): OpenAI's First In-House AI Chip Outperforms Nvidia's Vera Rubin in Inference Benchmark (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-16-000013",
-        "published": "2026-12-16T00:00:13+00:00"
+        "title": "MORNING WIRE · 2026-12-16 — Markets await November US retail sales and Thursday's Bank of England rate decision…",
+        "link": "https://citadelwire.com/posts/2026-12-16-123244",
+        "published": "2026-12-16T12:32:44+00:00"
       },
       {
-        "title": "If you find Citadel Wire useful, consider donating to help cover our infrastructure costs. We run on…",
-        "link": "https://citadelwire.com/posts/2026-12-15-234512",
-        "published": "2026-12-15T23:45:12+00:00"
+        "title": "MAIN WIRE (12:00 UTC): Russian Strikes Halt Sumy Oil Refinery and Hit Kyiv Heating Network Amid Final Prisoner Swap (+3)",
+        "link": "https://citadelwire.com/posts/2026-12-16-120014",
+        "published": "2026-12-16T12:00:14+00:00"
       },
       {
-        "title": "MAIN WIRE (23:00 UTC): House GOP Revolt Sinks Procedural Vote on Annual Defense Bill (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-15-230013",
-        "published": "2026-12-15T23:00:13+00:00"
+        "title": "MAIN WIRE (11:00 UTC): Indonesia Raises Interest Rates for Fifth Time This Year as Rupiah Lags Asia (+4)",
+        "link": "https://citadelwire.com/posts/2026-12-16-110013",
+        "published": "2026-12-16T11:00:13+00:00"
       },
       {
-        "title": "EDITOR WIRE: House GOP pulls revived FISA Section 702 vote as Freedom Caucus blocks clean nine-month renewal without…",
-        "link": "https://citadelwire.com/posts/2026-12-15-225213",
-        "published": "2026-12-15T22:52:13+00:00"
+        "title": "MAIN WIRE (10:00 UTC): Russia Reroutes U.S.-Rejected Diesel Cargoes to New Buyers (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-16-100013",
+        "published": "2026-12-16T10:00:13+00:00"
       },
       {
-        "title": "EDITOR WIRE: Reserve Bank of Australia sells ~36 tonnes of gold — nearly half its bullion reserves — in first sale…",
-        "link": "https://citadelwire.com/posts/2026-12-15-222705",
-        "published": "2026-12-15T22:27:05+00:00"
+        "title": "MAIN WIRE (09:00 UTC): North Korea Fires Unidentified Projectile Toward Yellow Sea",
+        "link": "https://citadelwire.com/posts/2026-12-16-090013",
+        "published": "2026-12-16T09:00:13+00:00"
       },
       {
-        "title": "MAIN WIRE (22:00 UTC): Zelensky Offers to Step Down if Russia Ends Ukraine War (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-15-220013",
-        "published": "2026-12-15T22:00:13+00:00"
+        "title": "MAIN WIRE (08:00 UTC): UK Inflation Holds Steady at 3.6% Ahead of Bank of England Rate Decision (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-16-080013",
+        "published": "2026-12-16T08:00:13+00:00"
       },
       {
-        "title": "DAILY WIRE · 2026-12-15 — Russia Strikes Kyiv Hours After Opening Largest War Prisoner Swap",
-        "link": "https://citadelwire.com/posts/2026-12-15-213013",
-        "published": "2026-12-15T21:30:13+00:00"
+        "title": "MAIN WIRE (07:00 UTC): Malaysia Leads Global U.S. Exports of AI Servers at 16.2% Share (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-16-070013",
+        "published": "2026-12-16T07:00:13+00:00"
       }
     ]
   }
