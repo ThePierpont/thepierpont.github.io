@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:27:29+00:00",
+  "updated": "2026-12-20T18:30:56+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
@@ -495,44 +495,44 @@
     "source": "Citadel Wire",
     "items": [
       {
+        "title": "MAIN WIRE (18:00 UTC): U.S. Senate Passes Chip Export-Control Package, Sending Bills to House (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-20-180006",
+        "published": "2026-12-20T18:00:06+00:00"
+      },
+      {
+        "title": "MAIN WIRE (17:00 UTC): FDA Clears Unlicensed Inventor to Test Concentrated Bleach Injections in Cancer Patients",
+        "link": "https://citadelwire.com/posts/2026-12-20-170006",
+        "published": "2026-12-20T17:00:06+00:00"
+      },
+      {
+        "title": "EDITOR WIRE: Source-Code Audit Maps Compellable Metadata Across Five Public Signal Repositories",
+        "link": "https://citadelwire.com/posts/2026-12-20-163712",
+        "published": "2026-12-20T16:37:12+00:00"
+      },
+      {
+        "title": "MAIN WIRE (16:00 UTC): Gunfire Kills at Least One Returning Hezbollah Protester in Beirut (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-20-160005",
+        "published": "2026-12-20T16:00:05+00:00"
+      },
+      {
+        "title": "EDITOR WIRE: O'Beirne Unveils Hashstone Soft-Fork Draft, Narrowing Bitcoin Post-Quantum Split With Waystone",
+        "link": "https://citadelwire.com/posts/2026-12-20-152655",
+        "published": "2026-12-20T15:26:55+00:00"
+      },
+      {
+        "title": "MAIN WIRE (15:00 UTC): U.S. Senate Confirms Over 100 Trump Nominees, Installing New CFPB and SEC Officials (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-20-150006",
+        "published": "2026-12-20T15:00:06+00:00"
+      },
+      {
+        "title": "MAIN WIRE (14:00 UTC): France Discloses Foiled Terror Plot Against Political Figures and Media Outlets",
+        "link": "https://citadelwire.com/posts/2026-12-20-140007",
+        "published": "2026-12-20T14:00:07+00:00"
+      },
+      {
         "title": "MAIN WIRE (13:00 UTC): U.S. Democrats Target SpaceX Over Ukraine Satellite Throttling and Broadband Rules (+1)",
         "link": "https://citadelwire.com/posts/2026-12-20-130006",
         "published": "2026-12-20T13:00:06+00:00"
-      },
-      {
-        "title": "MORNING WIRE · 2026-12-20 — Bitcoin trades at $46,538 on Sunday's live tape while cash markets remain shut with…",
-        "link": "https://citadelwire.com/posts/2026-12-20-123323",
-        "published": "2026-12-20T12:33:23+00:00"
-      },
-      {
-        "title": "MAIN WIRE (12:00 UTC): Cyberattack on South Korea's Nuclear Operator Leaks 17,000 Employee Records (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-20-120006",
-        "published": "2026-12-20T12:00:06+00:00"
-      },
-      {
-        "title": "MAIN WIRE (11:00 UTC): Canada Imposes 25% Surtax on Third-Country Goods With Russian Steel or Aluminum (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-20-110006",
-        "published": "2026-12-20T11:00:06+00:00"
-      },
-      {
-        "title": "MAIN WIRE (10:00 UTC): Houthi Drone Strikes Liquefied Petroleum Gas Facility in Saudi Arabia's Jeddah (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-20-100006",
-        "published": "2026-12-20T10:00:06+00:00"
-      },
-      {
-        "title": "MAIN WIRE (09:00 UTC): Hezbollah Escalates Beirut Protests With Rally Near Prime Minister's Office (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-20-090006",
-        "published": "2026-12-20T09:00:06+00:00"
-      },
-      {
-        "title": "MAIN WIRE (08:00 UTC): Ukraine Targets Crimea Bridge for Second Time in Three Days, Halting Rail Traffic (+4)",
-        "link": "https://citadelwire.com/posts/2026-12-20-080006",
-        "published": "2026-12-20T08:00:06+00:00"
-      },
-      {
-        "title": "CODE WIRE: OpenCode v2.6.6",
-        "link": "https://citadelwire.com/posts/2026-12-20-073906",
-        "published": "2026-12-20T07:39:06+00:00"
       }
     ]
   }
