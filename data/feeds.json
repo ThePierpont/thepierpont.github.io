@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T22:13:59+00:00",
+  "updated": "2026-12-20T01:05:44+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
@@ -495,6 +495,26 @@
     "source": "Citadel Wire",
     "items": [
       {
+        "title": "MAIN WIRE (01:00 UTC): Australia's Home Affairs Takes Portals Offline as Cyber Wave Tops 60 Targets (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-20-010006",
+        "published": "2026-12-20T01:00:06+00:00"
+      },
+      {
+        "title": "EDITOR WIRE: Report Alleges Wiped Computers and Missing Files at Israeli PMO After Netanyahu Exit",
+        "link": "https://citadelwire.com/posts/2026-12-20-001717",
+        "published": "2026-12-20T00:17:17+00:00"
+      },
+      {
+        "title": "If you find Citadel Wire useful, consider donating to help cover our infrastructure costs. We run on…",
+        "link": "https://citadelwire.com/posts/2026-12-20-001504",
+        "published": "2026-12-20T00:15:04+00:00"
+      },
+      {
+        "title": "MAIN WIRE (00:00 UTC): Netanyahu Supporters Clash With Police in Tel Aviv, Wounding 29 Officers",
+        "link": "https://citadelwire.com/posts/2026-12-20-000006",
+        "published": "2026-12-20T00:00:06+00:00"
+      },
+      {
         "title": "MAIN WIRE (22:00 UTC): Cuba Warns of 'Hell on Earth' if Attacked as U.S. Blockade Drives 12% GDP Drop (+2)",
         "link": "https://citadelwire.com/posts/2026-12-19-220006",
         "published": "2026-12-19T22:00:06+00:00"
@@ -513,26 +533,6 @@
         "title": "MAIN WIRE (21:00 UTC): Houthis Threaten Saudi Red Sea Ports After New Jazan Power-Grid Strikes",
         "link": "https://citadelwire.com/posts/2026-12-19-210005",
         "published": "2026-12-19T21:00:05+00:00"
-      },
-      {
-        "title": "MAIN WIRE (20:00 UTC): U.S. Treasury Lifts Sanctions on Six Companies and Nine Tankers Linked to Iranian Oil (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-19-200005",
-        "published": "2026-12-19T20:00:05+00:00"
-      },
-      {
-        "title": "MAIN WIRE (19:00 UTC): Incoming House Defense Chair Challenges Sentinel ICBM as Cost Hits $155–$185 Billion (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-19-190005",
-        "published": "2026-12-19T19:00:05+00:00"
-      },
-      {
-        "title": "EDITOR WIRE: House Sets Fast-Track Monday Votes on Five AI Chip Export Bills",
-        "link": "https://citadelwire.com/posts/2026-12-19-181434",
-        "published": "2026-12-19T18:14:34+00:00"
-      },
-      {
-        "title": "MAIN WIRE (18:00 UTC): U.S. Reportedly Blames Russian Spies for Deadly Serbian TNT Factory Explosions (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-19-180006",
-        "published": "2026-12-19T18:00:06+00:00"
       }
     ]
   }
