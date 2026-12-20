@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:30:56+00:00",
+  "updated": "2026-12-20T22:29:21+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
@@ -495,6 +495,31 @@
     "source": "Citadel Wire",
     "items": [
       {
+        "title": "MAIN WIRE (22:00 UTC): Serbia Invites EU Investigators Into Deadly Arms Factory Blast as Toll Hits 16 (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-20-220007",
+        "published": "2026-12-20T22:00:07+00:00"
+      },
+      {
+        "title": "DAILY WIRE · 2026-12-20 — U.S. Senate Adjourns Without Defense Bill While Renewing Spy Powers and Seating…",
+        "link": "https://citadelwire.com/posts/2026-12-20-213006",
+        "published": "2026-12-20T21:30:06+00:00"
+      },
+      {
+        "title": "MAIN WIRE (21:00 UTC): Chinese Miner Supplies First Copper Cargo to U.S. on Washington-Backed Lobito Railway (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-20-210006",
+        "published": "2026-12-20T21:00:06+00:00"
+      },
+      {
+        "title": "MAIN WIRE (20:00 UTC): Ukraine Claims Flamingo Missiles Struck Kerch Bridge Rail Arch, Halting Crimea Transport",
+        "link": "https://citadelwire.com/posts/2026-12-20-200006",
+        "published": "2026-12-20T20:00:06+00:00"
+      },
+      {
+        "title": "MAIN WIRE (19:00 UTC): Iran Orders Nationwide Government Shutdown Tuesday to Conserve Fuel (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-20-190006",
+        "published": "2026-12-20T19:00:06+00:00"
+      },
+      {
         "title": "MAIN WIRE (18:00 UTC): U.S. Senate Passes Chip Export-Control Package, Sending Bills to House (+1)",
         "link": "https://citadelwire.com/posts/2026-12-20-180006",
         "published": "2026-12-20T18:00:06+00:00"
@@ -508,31 +533,6 @@
         "title": "EDITOR WIRE: Source-Code Audit Maps Compellable Metadata Across Five Public Signal Repositories",
         "link": "https://citadelwire.com/posts/2026-12-20-163712",
         "published": "2026-12-20T16:37:12+00:00"
-      },
-      {
-        "title": "MAIN WIRE (16:00 UTC): Gunfire Kills at Least One Returning Hezbollah Protester in Beirut (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-20-160005",
-        "published": "2026-12-20T16:00:05+00:00"
-      },
-      {
-        "title": "EDITOR WIRE: O'Beirne Unveils Hashstone Soft-Fork Draft, Narrowing Bitcoin Post-Quantum Split With Waystone",
-        "link": "https://citadelwire.com/posts/2026-12-20-152655",
-        "published": "2026-12-20T15:26:55+00:00"
-      },
-      {
-        "title": "MAIN WIRE (15:00 UTC): U.S. Senate Confirms Over 100 Trump Nominees, Installing New CFPB and SEC Officials (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-20-150006",
-        "published": "2026-12-20T15:00:06+00:00"
-      },
-      {
-        "title": "MAIN WIRE (14:00 UTC): France Discloses Foiled Terror Plot Against Political Figures and Media Outlets",
-        "link": "https://citadelwire.com/posts/2026-12-20-140007",
-        "published": "2026-12-20T14:00:07+00:00"
-      },
-      {
-        "title": "MAIN WIRE (13:00 UTC): U.S. Democrats Target SpaceX Over Ukraine Satellite Throttling and Broadband Rules (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-20-130006",
-        "published": "2026-12-20T13:00:06+00:00"
       }
     ]
   }
