@@ -1,9 +1,21 @@
 {
-  "updated": "2026-12-22T16:52:49+00:00",
+  "updated": "2026-12-22T22:03:24+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
     "diary": [
+      {
+        "title": "Avengers: Doomsday",
+        "year": "2026",
+        "rating": 2.0,
+        "liked": false,
+        "rewatch": false,
+        "watched": "2026-12-22",
+        "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
+        "review": "Did this really have to be just one two and a half hour movie",
+        "link": "https://letterboxd.com/thepierpont/film/avengers-doomsday/",
+        "published": "2026-12-22T19:13:43+00:00"
+      },
       {
         "title": "Dune: Part Three",
         "year": "2026",
@@ -111,18 +123,6 @@
         "review": "I am so grateful this way made before every movie had a comedy relief.\n\nCaesar is the leader everyone wants to be, but a lot of them end up just being Koba pretending to be Caesar",
         "link": "https://letterboxd.com/thepierpont/film/dawn-of-the-planet-of-the-apes/",
         "published": "2026-11-09T05:01:22+00:00"
-      },
-      {
-        "title": "Wild Horse Nine",
-        "year": "2026",
-        "rating": 4.5,
-        "liked": true,
-        "rewatch": false,
-        "watched": "2026-11-08",
-        "poster": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c",
-        "review": "I should write a memoir \n\nI think about death more than the average person. Grappling ideas of what you believe in, coming to terms with the fairness of it, and trying to keep everything neat. \nI also love conspiracy theories. \nSo battling the themes of guilt and coming to terms with who you are, while blending it in the story of a person with such massive ramifications from their past, was a beautiful peace that spoke to me more than it will the average person\nThe story is very light, but the characters are massive",
-        "link": "https://letterboxd.com/thepierpont/film/wild-horse-nine/",
-        "published": "2026-11-08T19:38:14+00:00"
       }
     ],
     "lists": [
@@ -132,7 +132,7 @@
         "published": "2026-01-09T02:25:06+00:00",
         "description": "",
         "ranked": true,
-        "count": 55,
+        "count": 56,
         "films": [
           {
             "title": "The Invite",
@@ -312,7 +312,7 @@
         "slug": "2026-ranked",
         "title": "2026 Ranked",
         "link": "https://letterboxd.com/ThePierpont/list/2026-ranked/",
-        "count": 55,
+        "count": 56,
         "top": [
           {
             "title": "The Invite",
@@ -495,44 +495,44 @@
     "source": "Citadel Wire",
     "items": [
       {
-        "title": "MAIN WIRE (16:00 UTC): USPS Confirms Cyberattack After Extortion Group Claims Data Theft (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-22-160007",
-        "published": "2026-12-22T16:00:07+00:00"
+        "title": "MAIN WIRE (22:00 UTC): U.S. Intelligence Finds Nvidia Jetson Chips in Iranian Drones Used Against American Forces (+3)",
+        "link": "https://citadelwire.com/posts/2026-12-22-220008",
+        "published": "2026-12-22T22:00:08+00:00"
       },
       {
-        "title": "MAIN WIRE (15:00 UTC): White House AI Task Force Backs Existing Laws Over New Federal Rules (+4)",
-        "link": "https://citadelwire.com/posts/2026-12-22-150007",
-        "published": "2026-12-22T15:00:07+00:00"
+        "title": "EDITOR WIRE: Anthropic Quietly Publishes 222 Claude Cryptography Notes Covering Bitcoin and Zcash Post-Quantum Designs",
+        "link": "https://citadelwire.com/posts/2026-12-22-214925",
+        "published": "2026-12-22T21:49:25+00:00"
       },
       {
-        "title": "MAIN WIRE (14:00 UTC): Iraq Opens Inquiry Into Deadly U.S. Strike on Iranians as Kataib Hezbollah Rejects… (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-22-140007",
-        "published": "2026-12-22T14:00:07+00:00"
+        "title": "DAILY WIRE · 2026-12-22 — U.S. AI Chip Curbs Spark Global Tech Selloff and S&P Downgrade of Nvidia",
+        "link": "https://citadelwire.com/posts/2026-12-22-213007",
+        "published": "2026-12-22T21:30:07+00:00"
       },
       {
-        "title": "MAIN WIRE (13:00 UTC): Global Chip Stocks Slide as ASML Warns U.S. Curbs Could Worsen Shortages (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-22-130008",
-        "published": "2026-12-22T13:00:08+00:00"
+        "title": "MAIN WIRE (21:00 UTC): 'Dirty Wrap' Linux Kernel Flaw Lets Unprivileged Users Escape Docker Containers (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-22-210007",
+        "published": "2026-12-22T21:00:07+00:00"
       },
       {
-        "title": "MORNING WIRE · 2026-12-22 — Oil climbed to $89.91 after a projectile struck an LNG tanker off Khor Fakkan and…",
-        "link": "https://citadelwire.com/posts/2026-12-22-123334",
-        "published": "2026-12-22T12:33:34+00:00"
+        "title": "MAIN WIRE (20:00 UTC): METR Finds Anthropic Controls Insufficient to Detect Rogue AI Sabotage (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-22-200007",
+        "published": "2026-12-22T20:00:07+00:00"
       },
       {
-        "title": "MAIN WIRE (12:00 UTC): Nigeria Closes Niger Border Crossings After Influx of Nearly 13,000 Expelled Migrants (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-22-120007",
-        "published": "2026-12-22T12:00:07+00:00"
+        "title": "MAIN WIRE (19:00 UTC): Pentagon Sends Forces to Guantánamo Bay as U.S. Weighs Strikes on Cuba (+4)",
+        "link": "https://citadelwire.com/posts/2026-12-22-190008",
+        "published": "2026-12-22T19:00:08+00:00"
       },
       {
-        "title": "MAIN WIRE (11:00 UTC): UK Regulator Reprimands HMRC Over Hack Affecting 8.5 Million People (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-22-110007",
-        "published": "2026-12-22T11:00:07+00:00"
+        "title": "EDITOR WIRE: House Passes Sweeping S. 6088 AI Chip and Tool Curbs 331–0, Sending Bill to Trump",
+        "link": "https://citadelwire.com/posts/2026-12-22-185314",
+        "published": "2026-12-22T18:53:14+00:00"
       },
       {
-        "title": "MAIN WIRE (10:00 UTC): U.S. Ties Ukraine Security Guarantees to Parallel Europe-Russia Framework (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-22-100007",
-        "published": "2026-12-22T10:00:07+00:00"
+        "title": "MAIN WIRE (18:00 UTC): S&P Cuts Nvidia Credit Rating to AA- Over Export-Control and Oversight Risks (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-22-180007",
+        "published": "2026-12-22T18:00:07+00:00"
       }
     ]
   }
