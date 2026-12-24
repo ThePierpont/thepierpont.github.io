@@ -14,7 +14,7 @@ import { GTAOPass } from "three/addons/postprocessing/GTAOPass.js";
 import { ShaderPass } from "three/addons/postprocessing/ShaderPass.js";
 import { RectAreaLightUniformsLib } from "three/addons/lights/RectAreaLightUniformsLib.js";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
-import { createCaseViewer, pick } from "./case-viewer.js?v=1793944054";
+import { createCaseViewer, pick } from "./case-viewer.js?v=1798077472";
 
 const S = window.SITE || {};
 const $ = (s) => document.querySelector(s);
@@ -4026,7 +4026,7 @@ const loadDCSky = () => {
   }).catch((e) => console.warn("dc sky:", e));
 };
 const buildCity = () => {
-  const P = "images/city/", CITY_V = "?v=1793944054"; // bump when the pictures change
+  const P = "images/city/", CITY_V = "?v=1798077472"; // bump when the pictures change
   if (lite) { const im = new Image(); im.onload = () => { cityPhoto = im; drawWindow(); }; im.src = P + "flat.jpg" + CITY_V; return; }
   loadDCSky(); setInterval(loadDCSky, 15 * 60000); SKY.goal = skyGoal(); skyApply(SKY.goal, 1);
   const tex = (n) => new Promise((ok, no) => loader.load(P + n + CITY_V, (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; t.wrapS = THREE.MirroredRepeatWrapping; ok(t); }, undefined, no));
