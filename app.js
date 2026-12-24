@@ -636,11 +636,6 @@
       if (!feeds) return;
       if (feeds.letterboxd) renderLetterboxd(feeds.letterboxd);
       if (feeds.goodreads) renderGoodreads(feeds.goodreads);
-      const day = (feeds.updated || "").slice(0, 10);
-      if (day > (S.updated || "")) {
-        const el = $("[data-bind-date=updated]");
-        el.dateTime = day; el.textContent = fmtDate(day, { month: "long", day: "numeric" });
-      }
     })
     .catch(() => {}); // no feeds file (or opened as a local file): the site works without it
 
