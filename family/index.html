@@ -14,17 +14,22 @@ p{min-height:26px;margin:14px 0 0;color:#ffd899}
 <form><h1>This page is private</h1><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" required autofocus><button>Open</button><p role="status"></p></form>
 <noscript>This page needs JavaScript to unlock.</noscript>
 <script>
-(()=>{const $=s=>document.querySelector(s),say=t=>$('p').textContent=t;let packed;
-async function load(){if(packed)return packed;let r=await fetch('archive.bin?v=1798100852');if(!r.ok)throw Error('load');let total=+r.headers.get('content-length')||0,rd=r.body.getReader(),parts=[],n=0;
+(()=>{const $=s=>document.querySelector(s),say=t=>{if(asked)$('p').textContent=t};let asked=false,getting=null;
+// The download starts right away, while the password is being typed. It is useless without the password.
+const load=()=>getting??=pull().catch(e=>{getting=null;throw e});load().catch(()=>{});
+async function pull(){let r=await fetch('archive.bin?v=1798102990');if(!r.ok)throw Error('load');let total=+r.headers.get('content-length')||0,rd=r.body.getReader(),parts=[],n=0;
 for(;;){let {done,value}=await rd.read();if(done)break;parts.push(value);n+=value.length;say('Loading'+(total?' '+Math.min(99,Math.floor(n/total*100))+'%':'…'))}
-return packed=new Uint8Array(await new Blob(parts).arrayBuffer())}
-$('form').onsubmit=async e=>{e.preventDefault();let b=$('button');b.disabled=true;
+return new Uint8Array(await new Blob(parts).arrayBuffer())}
+$('form').onsubmit=async e=>{e.preventDefault();let b=$('button');b.disabled=true;asked=true;say('Loading…');
 try{let d=await load();say('Unlocking…');let v=new DataView(d.buffer),raw=await crypto.subtle.importKey('raw',new TextEncoder().encode($('#pw').value.normalize('NFC')),'PBKDF2',false,['deriveKey']),
 key=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:d.slice(4,20),iterations:v.getUint32(20)},raw,{name:'AES-GCM',length:256},false,['decrypt']),plain;
 try{plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(24,36),additionalData:d.slice(0,36)},key,d.subarray(36))}catch{say('That password didn’t work. Try again.');b.disabled=false;$('#pw').select();return}
-let n=new DataView(plain).getUint32(0),list=JSON.parse(new TextDecoder().decode(new Uint8Array(plain,4,n))),at=4+n,html='',photos={},bytes={},names={};
-for(let [name,type,len] of list){let u=new Uint8Array(plain,at,len);at+=len;if(name==='page')html=new TextDecoder().decode(u);else{let url=URL.createObjectURL(new Blob([u],{type}));photos[name]=url;names[url]=name;bytes[name]=[type,u]}}
-window.photos=photos;window.photoData=src=>{let [t,u]=bytes[names[src]],s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode(...u.subarray(i,i+32768));return 'data:'+t+';base64,'+btoa(s)};
+let n=new DataView(plain).getUint32(0),list=JSON.parse(new TextDecoder().decode(new Uint8Array(plain,4,n))),at=4+n,html='',manifest={},photos={},bytes={},names={};
+for(let [name,type,len] of list){let u=new Uint8Array(plain,at,len);at+=len;if(name==='page')html=new TextDecoder().decode(u);else if(name==='manifest')manifest=JSON.parse(new TextDecoder().decode(u));else{let url=URL.createObjectURL(new Blob([u],{type}));photos[name]=url;names[url]=name;bytes[name]=[type,u]}}
+window.photos=photos;
+// Full pictures, videos and recordings: fetched and unlocked one at a time, when someone looks at them.
+let base=new URL('media/',location.href.split('#')[0]).href,wait={};window.galaxyMedia=name=>wait[name]??=(async()=>{let [id,type]=manifest[name],r=await fetch(base+id+'.bin');if(!r.ok)throw Error('media');let d=new Uint8Array(await r.arrayBuffer()),u=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(0,12),additionalData:new TextEncoder().encode(name)},key,d.subarray(12))),url=URL.createObjectURL(new Blob([u],{type}));names[url]=name;bytes[name]=[type,u];if(!type.startsWith('image/'))photos[name]=url;return url})().catch(e=>{delete wait[name];throw e});
+window.galaxyMedia.size=name=>{let n=manifest[name]?.[2]||0;return n>1e6?Math.round(n/1e6)+' MB':Math.max(1,Math.round(n/1e3))+' KB'};window.photoData=src=>{let [t,u]=bytes[names[src]],s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode(...u.subarray(i,i+32768));return 'data:'+t+';base64,'+btoa(s)};
 document.open();document.write(html);document.close()}
 catch(x){console.error(x);say('The page couldn’t load. Check your connection and try again.');b.disabled=false}}})();
 </script></body></html>
