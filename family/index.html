@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>Private page</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 60%,#1a2142 0,#060918 62%);color:#e6eaf6;font:17px/1.5 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
+form{width:min(360px,88vw)}
+h1{font:400 34px/1.1 Optima,Candara,"Gill Sans",sans-serif;color:#fff6e0;margin:0 0 22px}
+label{display:block;margin-bottom:8px;color:#c3cde8}
+input{width:100%;padding:13px 16px;font:inherit;color:#fff;background:#10172e;border:1px solid #4a5a8c;border-radius:12px}
+button{margin-top:14px;width:100%;padding:13px;font:inherit;font-weight:600;color:#141a30;background:#ffd899;border:0;border-radius:12px;cursor:pointer}
+button:disabled{opacity:.55;cursor:default}:focus-visible{outline:2px solid #ffd899;outline-offset:3px}
+p{min-height:26px;margin:14px 0 0;color:#ffd899}
+</style></head><body>
+<form><h1>This page is private</h1><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" required autofocus><button>Open</button><p role="status"></p></form>
+<noscript>This page needs JavaScript to unlock.</noscript>
+<script>
+(()=>{const $=s=>document.querySelector(s),say=t=>$('p').textContent=t;let packed;
+async function load(){if(packed)return packed;let r=await fetch('archive.bin?v=1798077419');if(!r.ok)throw Error('load');let total=+r.headers.get('content-length')||0,rd=r.body.getReader(),parts=[],n=0;
+for(;;){let {done,value}=await rd.read();if(done)break;parts.push(value);n+=value.length;say('Loading'+(total?' '+Math.min(99,Math.floor(n/total*100))+'%':'…'))}
+return packed=new Uint8Array(await new Blob(parts).arrayBuffer())}
+$('form').onsubmit=async e=>{e.preventDefault();let b=$('button');b.disabled=true;
+try{let d=await load();say('Unlocking…');let v=new DataView(d.buffer),raw=await crypto.subtle.importKey('raw',new TextEncoder().encode($('#pw').value.normalize('NFC')),'PBKDF2',false,['deriveKey']),
+key=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:d.slice(4,20),iterations:v.getUint32(20)},raw,{name:'AES-GCM',length:256},false,['decrypt']),plain;
+try{plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(24,36),additionalData:d.slice(0,36)},key,d.subarray(36))}catch{say('That password didn’t work. Try again.');b.disabled=false;$('#pw').select();return}
+let n=new DataView(plain).getUint32(0),list=JSON.parse(new TextDecoder().decode(new Uint8Array(plain,4,n))),at=4+n,html='',photos={},bytes={},names={};
+for(let [name,type,len] of list){let u=new Uint8Array(plain,at,len);at+=len;if(name==='page')html=new TextDecoder().decode(u);else{let url=URL.createObjectURL(new Blob([u],{type}));photos[name]=url;names[url]=name;bytes[name]=[type,u]}}
+window.photos=photos;window.photoData=src=>{let [t,u]=bytes[names[src]],s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode(...u.subarray(i,i+32768));return 'data:'+t+';base64,'+btoa(s)};
+document.open();document.write(html);document.close()}
+catch(x){console.error(x);say('The page couldn’t load. Check your connection and try again.');b.disabled=false}}})();
+</script></body></html>
