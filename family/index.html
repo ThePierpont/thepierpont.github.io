@@ -15,7 +15,7 @@ p{min-height:26px;margin:14px 0 0;color:#ffd899}
 <noscript>This page needs JavaScript to unlock.</noscript>
 <script>
 (()=>{const $=s=>document.querySelector(s),say=t=>$('p').textContent=t;let packed;
-async function load(){if(packed)return packed;let r=await fetch('archive.bin?v=1798092715');if(!r.ok)throw Error('load');let total=+r.headers.get('content-length')||0,rd=r.body.getReader(),parts=[],n=0;
+async function load(){if(packed)return packed;let r=await fetch('archive.bin?v=1798094646');if(!r.ok)throw Error('load');let total=+r.headers.get('content-length')||0,rd=r.body.getReader(),parts=[],n=0;
 for(;;){let {done,value}=await rd.read();if(done)break;parts.push(value);n+=value.length;say('Loading'+(total?' '+Math.min(99,Math.floor(n/total*100))+'%':'…'))}
 return packed=new Uint8Array(await new Blob(parts).arrayBuffer())}
 $('form').onsubmit=async e=>{e.preventDefault();let b=$('button');b.disabled=true;
