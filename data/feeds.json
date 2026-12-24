@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:50:20+00:00",
+  "updated": "2026-12-24T23:30:40+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
@@ -495,6 +495,31 @@
     "source": "Citadel Wire",
     "items": [
       {
+        "title": "MAIN WIRE (23:00 UTC): Judge Orders ICE to Stop Concealing Detainees' Locations",
+        "link": "https://citadelwire.com/posts/2026-12-24-230009",
+        "published": "2026-12-24T23:00:09+00:00"
+      },
+      {
+        "title": "DAILY WIRE · 2026-12-24 — Trump Commits to Signing Chip Export Curbs as U.S. and China Extend Trade Truce",
+        "link": "https://citadelwire.com/posts/2026-12-24-213009",
+        "published": "2026-12-24T21:30:09+00:00"
+      },
+      {
+        "title": "MAIN WIRE (21:00 UTC): Hackers Use AI Agents to Breach Three Defense Suppliers and Probe 51 U.S. Government… (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-24-210009",
+        "published": "2026-12-24T21:00:09+00:00"
+      },
+      {
+        "title": "MAIN WIRE (20:00 UTC): Canadian Bank Branches Face Cash Shortages After Cyber-Readiness Rush (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-24-200009",
+        "published": "2026-12-24T20:00:09+00:00"
+      },
+      {
+        "title": "MAIN WIRE (19:00 UTC): Trump Commits to Signing Unanimous Chip Export-Control Bill (+3)",
+        "link": "https://citadelwire.com/posts/2026-12-24-190009",
+        "published": "2026-12-24T19:00:09+00:00"
+      },
+      {
         "title": "MAIN WIRE (18:00 UTC): Trump Orders Review of Executive Powers to Curb White-Collar Offshoring (+1)",
         "link": "https://citadelwire.com/posts/2026-12-24-180009",
         "published": "2026-12-24T18:00:09+00:00"
@@ -508,31 +533,6 @@
         "title": "EDITOR WIRE: Trump Signs 2026 Farm Bill Reinstating Partial Beef Country-of-Origin Labeling Mandate",
         "link": "https://citadelwire.com/posts/2026-12-24-161837",
         "published": "2026-12-24T16:18:37+00:00"
-      },
-      {
-        "title": "MAIN WIRE (16:00 UTC): Attacks Hit Two Tankers Off Oman, Leaving Multiple Casualties (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-24-160008",
-        "published": "2026-12-24T16:00:08+00:00"
-      },
-      {
-        "title": "MAIN WIRE (15:00 UTC): Belgium Signs Transfer of 10 F-16 Fighter Jets to Ukraine (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-24-150009",
-        "published": "2026-12-24T15:00:09+00:00"
-      },
-      {
-        "title": "MAIN WIRE (14:00 UTC): Kremlin Rebuffs 16-Day Ukraine Truce Push as Sides Exchange War Dead (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-24-140009",
-        "published": "2026-12-24T14:00:09+00:00"
-      },
-      {
-        "title": "CODE WIRE: Nunchuk Android android.2.9.8",
-        "link": "https://citadelwire.com/posts/2026-12-24-130909",
-        "published": "2026-12-24T13:09:09+00:00"
-      },
-      {
-        "title": "MAIN WIRE (13:00 UTC): Turkey Begins Transfer of Russian S-400 Missile Systems (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-24-130009",
-        "published": "2026-12-24T13:00:09+00:00"
       }
     ]
   }
