@@ -17,7 +17,7 @@ p{min-height:26px;margin:14px 0 0;color:#ffd899}
 (()=>{const $=s=>document.querySelector(s),say=t=>{if(asked)$('p').textContent=t};let asked=false,getting=null;
 // The download starts right away, while the password is being typed. It is useless without the password.
 const load=()=>getting??=pull().catch(e=>{getting=null;throw e});load().catch(()=>{});
-async function pull(){let r=await fetch('archive.bin?v=1798103702');if(!r.ok)throw Error('load');let total=+r.headers.get('content-length')||0,rd=r.body.getReader(),parts=[],n=0;
+async function pull(){let r=await fetch('archive.bin?v=1798104337');if(!r.ok)throw Error('load');let total=+r.headers.get('content-length')||0,rd=r.body.getReader(),parts=[],n=0;
 for(;;){let {done,value}=await rd.read();if(done)break;parts.push(value);n+=value.length;say('Loading'+(total?' '+Math.min(99,Math.floor(n/total*100))+'%':'…'))}
 return new Uint8Array(await new Blob(parts).arrayBuffer())}
 $('form').onsubmit=async e=>{e.preventDefault();let b=$('button');b.disabled=true;asked=true;say('Loading…');
