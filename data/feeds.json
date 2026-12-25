@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:01:30+00:00",
+  "updated": "2026-12-25T19:54:52+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
@@ -495,6 +495,36 @@
     "source": "Citadel Wire",
     "items": [
       {
+        "title": "MAIN WIRE (19:00 UTC): Airstrikes Halt Yemen's Ras Isa Fuel Port as Projectile Hits Tanker Off Saudi Coast (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-25-190009",
+        "published": "2026-12-25T19:00:09+00:00"
+      },
+      {
+        "title": "MAIN WIRE (18:00 UTC): Adminer Patches Critical Pre-Auth Code-Execution Flaw While Docker Image Stays Vulnerable (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-25-180010",
+        "published": "2026-12-25T18:00:10+00:00"
+      },
+      {
+        "title": "EDITOR WIRE: Finland Neutralizes Downed Russian Kh-101 Cruise Missile Warhead at Pyhäjärvi Site",
+        "link": "https://citadelwire.com/posts/2026-12-25-171108",
+        "published": "2026-12-25T17:11:08+00:00"
+      },
+      {
+        "title": "MAIN WIRE (16:00 UTC): Finland Summons Russian Ambassador After Identifying Downed Kh-101 Cruise Missile (+3)",
+        "link": "https://citadelwire.com/posts/2026-12-25-160009",
+        "published": "2026-12-25T16:00:09+00:00"
+      },
+      {
+        "title": "MAIN WIRE (15:00 UTC): Japan Discloses Cyberattack Exposing Data of 300,000 People",
+        "link": "https://citadelwire.com/posts/2026-12-25-150009",
+        "published": "2026-12-25T15:00:09+00:00"
+      },
+      {
+        "title": "EDITOR WIRE: Trump Commits to Sign AI Chip Export Curbs as Beijing Warns of Countermeasures",
+        "link": "https://citadelwire.com/posts/2026-12-25-142010",
+        "published": "2026-12-25T14:20:10+00:00"
+      },
+      {
         "title": "MAIN WIRE (14:00 UTC): Bangladesh Deactivates 170,000 Mobile Financial Accounts as Hasina's Party Sets December… (+1)",
         "link": "https://citadelwire.com/posts/2026-12-25-140009",
         "published": "2026-12-25T14:00:09+00:00"
@@ -503,36 +533,6 @@
         "title": "EDITOR WIRE: Coinbase Confirms Christmas Day Deposit Bug Exploit as Trackers Flag Over $80M in Outflows",
         "link": "https://citadelwire.com/posts/2026-12-25-135855",
         "published": "2026-12-25T13:58:55+00:00"
-      },
-      {
-        "title": "MAIN WIRE (13:00 UTC): EU Confirms Explosive-Laden Missile Likely From Russia Violated Finnish Airspace (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-25-130009",
-        "published": "2026-12-25T13:00:09+00:00"
-      },
-      {
-        "title": "MORNING WIRE · 2026-12-25 — US and European cash markets are shut for Christmas with the S&P 500 at $7,427 and…",
-        "link": "https://citadelwire.com/posts/2026-12-25-123237",
-        "published": "2026-12-25T12:32:37+00:00"
-      },
-      {
-        "title": "MAIN WIRE (12:00 UTC): France's Interior Ministry Suffers Cyberattack as Asian Banks Recall Security Staff (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-25-120010",
-        "published": "2026-12-25T12:00:10+00:00"
-      },
-      {
-        "title": "MAIN WIRE (11:00 UTC): Sudan's Army Clashes With RSF Fighters Crossing From Ethiopia",
-        "link": "https://citadelwire.com/posts/2026-12-25-110010",
-        "published": "2026-12-25T11:00:10+00:00"
-      },
-      {
-        "title": "CODE WIRE: vLLM v0.36.0",
-        "link": "https://citadelwire.com/posts/2026-12-25-103910",
-        "published": "2026-12-25T10:39:10+00:00"
-      },
-      {
-        "title": "MAIN WIRE (09:00 UTC): Malaysia to Issue Biometric Digital IDs to Foreigners via MyNIISe App From January 1",
-        "link": "https://citadelwire.com/posts/2026-12-25-090009",
-        "published": "2026-12-25T09:00:09+00:00"
       }
     ]
   }
