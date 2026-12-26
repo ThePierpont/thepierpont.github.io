@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:17:03+00:00",
+  "updated": "2026-12-26T18:13:30+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
@@ -495,6 +495,36 @@
     "source": "Citadel Wire",
     "items": [
       {
+        "title": "MAIN WIRE (18:00 UTC): Russia Launches 187-Drone Daytime Wave as Kyiv Heating Outages Top 3,000 Buildings (+3)",
+        "link": "https://citadelwire.com/posts/2026-12-26-180010",
+        "published": "2026-12-26T18:00:10+00:00"
+      },
+      {
+        "title": "EDITOR WIRE: Citadel Wire Site Upgrades: Unified Catalysts, Auto-Discovered Hyperliquid Markets, and iOS PWA Fixes",
+        "link": "https://citadelwire.com/posts/2026-12-26-173317",
+        "published": "2026-12-26T17:33:17+00:00"
+      },
+      {
+        "title": "MAIN WIRE (17:00 UTC): Houthis Seize Mount al-Arous Overlooking Taiz as Missile Debris Kills Two in Riyadh (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-26-170012",
+        "published": "2026-12-26T17:00:12+00:00"
+      },
+      {
+        "title": "MAIN WIRE (15:00 UTC): Global Real House Prices Suffer Longest Decline Since 2008",
+        "link": "https://citadelwire.com/posts/2026-12-26-150010",
+        "published": "2026-12-26T15:00:10+00:00"
+      },
+      {
+        "title": "EDITOR WIRE: Iraq Places Forces on Highest Alert After Kataib Hezbollah Issues U.S. Embassy Stay-Away Notice",
+        "link": "https://citadelwire.com/posts/2026-12-26-143831",
+        "published": "2026-12-26T14:38:31+00:00"
+      },
+      {
+        "title": "MAIN WIRE (14:00 UTC): Iraq Tightens Security Around U.S. Embassy After Kataib Hezbollah Warning",
+        "link": "https://citadelwire.com/posts/2026-12-26-140010",
+        "published": "2026-12-26T14:00:10+00:00"
+      },
+      {
         "title": "MAIN WIRE (13:00 UTC): U.S. Congress Plans Hiring Ramp as AI-Drafted Bills Push Volume Past 13,500 (+1)",
         "link": "https://citadelwire.com/posts/2026-12-26-130010",
         "published": "2026-12-26T13:00:10+00:00"
@@ -503,36 +533,6 @@
         "title": "MORNING WIRE · 2026-12-26 — Bitcoin trades at $49,250 after failing to hold $50,000 following a patched Coinbase…",
         "link": "https://citadelwire.com/posts/2026-12-26-123309",
         "published": "2026-12-26T12:33:09+00:00"
-      },
-      {
-        "title": "MAIN WIRE (12:00 UTC): German Industry Group Forecasts 1.5% Production Drop as Smaller Firms Shut Down (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-26-120010",
-        "published": "2026-12-26T12:00:10+00:00"
-      },
-      {
-        "title": "MAIN WIRE (11:00 UTC): DR Congo's Ebola Death Toll Tops 7,000 With No Approved Vaccine (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-26-110010",
-        "published": "2026-12-26T11:00:10+00:00"
-      },
-      {
-        "title": "MAIN WIRE (10:00 UTC): Sudan Labels Alleged Ethiopian Backing of RSF a 'Declaration of War' (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-26-100010",
-        "published": "2026-12-26T10:00:10+00:00"
-      },
-      {
-        "title": "MAIN WIRE (09:00 UTC): Petroecuador Halts Ecuador's Largest Oil Refinery Amid El Niño Floods (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-26-090010",
-        "published": "2026-12-26T09:00:10+00:00"
-      },
-      {
-        "title": "MAIN WIRE (08:00 UTC): Russian Overnight Barrage Cuts East-Bank Kyiv Water Supply and Hits Port and Energy Sites (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-26-080010",
-        "published": "2026-12-26T08:00:10+00:00"
-      },
-      {
-        "title": "MAIN WIRE (07:00 UTC): Finland Probes Suspected Russian Military Plane Incursion Over Gulf of Finland (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-26-070010",
-        "published": "2026-12-26T07:00:10+00:00"
       }
     ]
   }
