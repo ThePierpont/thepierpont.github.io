@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:54:52+00:00",
+  "updated": "2026-12-26T00:08:25+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
@@ -495,44 +495,44 @@
     "source": "Citadel Wire",
     "items": [
       {
+        "title": "MAIN WIRE (00:00 UTC): INTERPOL-Led Crackdown Seizes $142 Million and Identifies 5,760 Cyber-Fraud Suspects",
+        "link": "https://citadelwire.com/posts/2026-12-26-000010",
+        "published": "2026-12-26T00:00:10+00:00"
+      },
+      {
+        "title": "EDITOR WIRE: Russia Resumes Ballistic Missile Strikes on Kyiv Roughly One Hour After Christmas Ceasefire Expires",
+        "link": "https://citadelwire.com/posts/2026-12-25-230706",
+        "published": "2026-12-25T23:07:06+00:00"
+      },
+      {
+        "title": "MAIN WIRE (23:00 UTC): Iran's IRGC Threatens U.S.-Linked Gulf AI Data Centers if Strikes Resume (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-25-230009",
+        "published": "2026-12-25T23:00:09+00:00"
+      },
+      {
+        "title": "MAIN WIRE (22:00 UTC): Russia-Ukraine Christmas Ceasefire Ends With No Reported Major Strikes",
+        "link": "https://citadelwire.com/posts/2026-12-25-220010",
+        "published": "2026-12-25T22:00:10+00:00"
+      },
+      {
+        "title": "WEEKLY WIRE · 2026-12-25 — President Donald Trump committed Thursday to signing Congress's unanimous AI chip…",
+        "link": "https://citadelwire.com/posts/2026-12-25-214510",
+        "published": "2026-12-25T21:45:10+00:00"
+      },
+      {
+        "title": "DAILY WIRE · 2026-12-25 — China Threatens Countermeasures Over U.S. AI Chip Export Curbs",
+        "link": "https://citadelwire.com/posts/2026-12-25-213009",
+        "published": "2026-12-25T21:30:09+00:00"
+      },
+      {
+        "title": "MAIN WIRE (20:00 UTC): Ukraine Receives Over $1.4 Billion From World Bank With Japan's Backing (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-25-200010",
+        "published": "2026-12-25T20:00:10+00:00"
+      },
+      {
         "title": "MAIN WIRE (19:00 UTC): Airstrikes Halt Yemen's Ras Isa Fuel Port as Projectile Hits Tanker Off Saudi Coast (+1)",
         "link": "https://citadelwire.com/posts/2026-12-25-190009",
         "published": "2026-12-25T19:00:09+00:00"
-      },
-      {
-        "title": "MAIN WIRE (18:00 UTC): Adminer Patches Critical Pre-Auth Code-Execution Flaw While Docker Image Stays Vulnerable (+2)",
-        "link": "https://citadelwire.com/posts/2026-12-25-180010",
-        "published": "2026-12-25T18:00:10+00:00"
-      },
-      {
-        "title": "EDITOR WIRE: Finland Neutralizes Downed Russian Kh-101 Cruise Missile Warhead at Pyhäjärvi Site",
-        "link": "https://citadelwire.com/posts/2026-12-25-171108",
-        "published": "2026-12-25T17:11:08+00:00"
-      },
-      {
-        "title": "MAIN WIRE (16:00 UTC): Finland Summons Russian Ambassador After Identifying Downed Kh-101 Cruise Missile (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-25-160009",
-        "published": "2026-12-25T16:00:09+00:00"
-      },
-      {
-        "title": "MAIN WIRE (15:00 UTC): Japan Discloses Cyberattack Exposing Data of 300,000 People",
-        "link": "https://citadelwire.com/posts/2026-12-25-150009",
-        "published": "2026-12-25T15:00:09+00:00"
-      },
-      {
-        "title": "EDITOR WIRE: Trump Commits to Sign AI Chip Export Curbs as Beijing Warns of Countermeasures",
-        "link": "https://citadelwire.com/posts/2026-12-25-142010",
-        "published": "2026-12-25T14:20:10+00:00"
-      },
-      {
-        "title": "MAIN WIRE (14:00 UTC): Bangladesh Deactivates 170,000 Mobile Financial Accounts as Hasina's Party Sets December… (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-25-140009",
-        "published": "2026-12-25T14:00:09+00:00"
-      },
-      {
-        "title": "EDITOR WIRE: Coinbase Confirms Christmas Day Deposit Bug Exploit as Trackers Flag Over $80M in Outflows",
-        "link": "https://citadelwire.com/posts/2026-12-25-135855",
-        "published": "2026-12-25T13:58:55+00:00"
       }
     ]
   }
