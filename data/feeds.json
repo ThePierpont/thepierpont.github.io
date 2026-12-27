@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T16:17:38+00:00",
+  "updated": "2026-12-27T21:28:13+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
@@ -495,6 +495,31 @@
     "source": "Citadel Wire",
     "items": [
       {
+        "title": "MAIN WIRE (21:00 UTC): Student List's Radomir Saičić Set to Win Serbian Presidency on Record-Low Turnout",
+        "link": "https://citadelwire.com/posts/2026-12-27-210011",
+        "published": "2026-12-27T21:00:11+00:00"
+      },
+      {
+        "title": "MAIN WIRE (20:00 UTC): CARICOM Offers to Mediate U.S.-Cuba Tensions as Two Members Break Ranks (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-27-200011",
+        "published": "2026-12-27T20:00:11+00:00"
+      },
+      {
+        "title": "MAIN WIRE (19:00 UTC): White House Warns Lawmakers Chip Bill Makes Chinese Attack on Taiwan 'Inevitable' (+3)",
+        "link": "https://citadelwire.com/posts/2026-12-27-190011",
+        "published": "2026-12-27T19:00:11+00:00"
+      },
+      {
+        "title": "MAIN WIRE (18:00 UTC): Partisans Claim Sabotage of Gas Pipeline Near Russia's Portovaya LNG Plant",
+        "link": "https://citadelwire.com/posts/2026-12-27-180011",
+        "published": "2026-12-27T18:00:11+00:00"
+      },
+      {
+        "title": "MAIN WIRE (17:00 UTC): Internal Air Force Study Finds Early Iran War Failures Leave U.S. Vulnerable Against China (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-27-170011",
+        "published": "2026-12-27T17:00:11+00:00"
+      },
+      {
         "title": "EDITOR WIRE: Beijing Condemns U.S. Drills and Blockade Targeting Cuba While Stopping Short of Retaliatory Threats",
         "link": "https://citadelwire.com/posts/2026-12-27-161312",
         "published": "2026-12-27T16:13:12+00:00"
@@ -508,31 +533,6 @@
         "title": "MAIN WIRE (15:00 UTC): Iran Rules Out Nuclear Inspectors and Claims Program Is 'Stronger Than Before' (+2)",
         "link": "https://citadelwire.com/posts/2026-12-27-150011",
         "published": "2026-12-27T15:00:11+00:00"
-      },
-      {
-        "title": "MAIN WIRE (14:00 UTC): Israeli Shelling in Southern Syria Disables Water Station Serving 15,000",
-        "link": "https://citadelwire.com/posts/2026-12-27-140011",
-        "published": "2026-12-27T14:00:11+00:00"
-      },
-      {
-        "title": "MORNING WIRE · 2026-12-27 — Middle East and Black Sea flashpoints lead weekend risk ahead of tonight's futures…",
-        "link": "https://citadelwire.com/posts/2026-12-27-123351",
-        "published": "2026-12-27T12:33:51+00:00"
-      },
-      {
-        "title": "MAIN WIRE (12:00 UTC): Israel Strikes Eastern Lebanon After First Evacuation Warning Since September",
-        "link": "https://citadelwire.com/posts/2026-12-27-120010",
-        "published": "2026-12-27T12:00:10+00:00"
-      },
-      {
-        "title": "MAIN WIRE (11:00 UTC): AI-Driven Bank Cyberattacks Strain Incident-Response Firms Like CrowdStrike (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-27-110011",
-        "published": "2026-12-27T11:00:11+00:00"
-      },
-      {
-        "title": "MAIN WIRE (10:00 UTC): Hezbollah Suspends Beirut Airport Blockade as Authorities Move to Resume Flights (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-27-100011",
-        "published": "2026-12-27T10:00:11+00:00"
       }
     ]
   }
