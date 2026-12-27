@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:59:37+00:00",
+  "updated": "2026-12-27T01:37:13+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
@@ -495,6 +495,26 @@
     "source": "Citadel Wire",
     "items": [
       {
+        "title": "MAIN WIRE (01:00 UTC): Tel Aviv Pro-Netanyahu Clashes Injure 31 Police Officers as Crowd Breaches Ayalon Highway (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-27-010010",
+        "published": "2026-12-27T01:00:10+00:00"
+      },
+      {
+        "title": "MAIN WIRE (00:00 UTC): Beirut Airport Suspends All Flights Until Monday Amid Hezbollah Roadblocks (+4)",
+        "link": "https://citadelwire.com/posts/2026-12-27-000010",
+        "published": "2026-12-27T00:00:10+00:00"
+      },
+      {
+        "title": "MAIN WIRE (23:00 UTC): Suspected Russian Drone Crashes in Southeastern Poland After Airspace Breach (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-26-230010",
+        "published": "2026-12-26T23:00:10+00:00"
+      },
+      {
+        "title": "MAIN WIRE (22:00 UTC): Israel Strikes Near Beirut Targeting Hezbollah's Top Military Commander (+1)",
+        "link": "https://citadelwire.com/posts/2026-12-26-220011",
+        "published": "2026-12-26T22:00:11+00:00"
+      },
+      {
         "title": "DAILY WIRE · 2026-12-26 — Russia Pounds Ukrainian Grid After Truce Ends as Drone Enters Poland",
         "link": "https://citadelwire.com/posts/2026-12-26-213010",
         "published": "2026-12-26T21:30:10+00:00"
@@ -513,26 +533,6 @@
         "title": "MAIN WIRE (19:00 UTC): Russian Energy Strike Cuts Power Across Ukraine's Dnipropetrovsk Region (+2)",
         "link": "https://citadelwire.com/posts/2026-12-26-190010",
         "published": "2026-12-26T19:00:10+00:00"
-      },
-      {
-        "title": "EDITOR WIRE: Rogers Communications Breach May Have Exposed Customer Names, Addresses, Emails, Phone Numbers, and…",
-        "link": "https://citadelwire.com/posts/2026-12-26-181923",
-        "published": "2026-12-26T18:19:23+00:00"
-      },
-      {
-        "title": "MAIN WIRE (18:00 UTC): Russia Launches 187-Drone Daytime Wave as Kyiv Heating Outages Top 3,000 Buildings (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-26-180010",
-        "published": "2026-12-26T18:00:10+00:00"
-      },
-      {
-        "title": "EDITOR WIRE: Citadel Wire Site Upgrades: Unified Catalysts, Auto-Discovered Hyperliquid Markets, and iOS PWA Fixes",
-        "link": "https://citadelwire.com/posts/2026-12-26-173317",
-        "published": "2026-12-26T17:33:17+00:00"
-      },
-      {
-        "title": "MAIN WIRE (17:00 UTC): Houthis Seize Mount al-Arous Overlooking Taiz as Missile Debris Kills Two in Riyadh (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-26-170012",
-        "published": "2026-12-26T17:00:12+00:00"
       }
     ]
   }
