@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:42:51+00:00",
+  "updated": "2026-12-30T23:40:58+00:00",
   "letterboxd": {
     "username": "ThePierpont",
     "profile": "https://letterboxd.com/ThePierpont/",
@@ -495,6 +495,36 @@
     "source": "Citadel Wire",
     "items": [
       {
+        "title": "EDITOR WIRE: Five U.S. Agencies Name Elliptic Curves and Pairing Crypto for Accelerated Post-Quantum Exit as NIST…",
+        "link": "https://citadelwire.com/posts/2026-12-30-231740",
+        "published": "2026-12-30T23:17:40+00:00"
+      },
+      {
+        "title": "MAIN WIRE (23:00 UTC): NSA Flags Cryptographic Standards Vulnerable to AI, Urges Faster Post-Quantum Shift (+2)",
+        "link": "https://citadelwire.com/posts/2026-12-30-230013",
+        "published": "2026-12-30T23:00:13+00:00"
+      },
+      {
+        "title": "MAIN WIRE (22:00 UTC): Trump Convenes National Security Team at Mar-a-Lago Over Potential Iran Strikes (+3)",
+        "link": "https://citadelwire.com/posts/2026-12-30-220013",
+        "published": "2026-12-30T22:00:13+00:00"
+      },
+      {
+        "title": "DAILY WIRE · 2026-12-30 — Fed Minutes Back Further 2027 Rate Hikes as 10-Year Yield Holds Above 5%",
+        "link": "https://citadelwire.com/posts/2026-12-30-213013",
+        "published": "2026-12-30T21:30:13+00:00"
+      },
+      {
+        "title": "MAIN WIRE (21:00 UTC): Fed Minutes Signal More Rate Hikes in 2027 After Inflation Fight Stalls (+3)",
+        "link": "https://citadelwire.com/posts/2026-12-30-210014",
+        "published": "2026-12-30T21:00:14+00:00"
+      },
+      {
+        "title": "EDITOR WIRE: Why Hourly Wire Stays Quiet When Nothing Clears the Bar",
+        "link": "https://citadelwire.com/posts/2026-12-30-181202",
+        "published": "2026-12-30T18:12:02+00:00"
+      },
+      {
         "title": "EDITOR WIRE: Vitalik Buterin Unveils Overhauled EIP-8141 Plan for Native Post-Quantum Ethereum Accounts",
         "link": "https://citadelwire.com/posts/2026-12-30-163456",
         "published": "2026-12-30T16:34:56+00:00"
@@ -503,36 +533,6 @@
         "title": "EDITOR WIRE: SpaceX and Tesla Cut Off From Anthropic AI Models After Covert Claude-to-Grok Training, NYT Reports",
         "link": "https://citadelwire.com/posts/2026-12-30-161649",
         "published": "2026-12-30T16:16:49+00:00"
-      },
-      {
-        "title": "EDITOR WIRE: Japan's Mizuho Bank to Pull Online and Mobile Banking Offline for 54 Hours Over New Year as Cyberattack…",
-        "link": "https://citadelwire.com/posts/2026-12-30-151514",
-        "published": "2026-12-30T15:15:14+00:00"
-      },
-      {
-        "title": "MAIN WIRE (15:00 UTC): Russia and Ukraine Swap 350 POWs Each Ahead of 48-Hour New Year Truce (+3)",
-        "link": "https://citadelwire.com/posts/2026-12-30-150013",
-        "published": "2026-12-30T15:00:13+00:00"
-      },
-      {
-        "title": "EDITOR WIRE: Zcash Developers Propose Hinoki Post-Quantum zk-SNARK for Mid-January Upgrade",
-        "link": "https://citadelwire.com/posts/2026-12-30-142813",
-        "published": "2026-12-30T14:28:13+00:00"
-      },
-      {
-        "title": "EDITOR WIRE: Ethereum Foundation Researcher Claims AI-Assisted Elliptic Curve Attack Beats Pollard's Rho on P-521,…",
-        "link": "https://citadelwire.com/posts/2026-12-30-141012",
-        "published": "2026-12-30T14:10:12+00:00"
-      },
-      {
-        "title": "MAIN WIRE (14:00 UTC): Projectile Strikes Tanker at Saudi Jazan Refinery Amid Houthi Red Sea Warnings (+1)",
-        "link": "https://citadelwire.com/posts/2026-12-30-140012",
-        "published": "2026-12-30T14:00:12+00:00"
-      },
-      {
-        "title": "EDITOR WIRE: CUBA SITREP #6: Mar-a-Lago Coalition Issues Cuba Declaration as Havana Rejects Talks Ahead of 19:00 UTC…",
-        "link": "https://citadelwire.com/posts/2026-12-30-134612",
-        "published": "2026-12-30T13:46:12+00:00"
       }
     ]
   }
